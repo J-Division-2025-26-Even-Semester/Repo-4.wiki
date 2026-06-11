@@ -48,3 +48,4 @@ Compared with other motor types, the selected 200 RPM DC geared motor provides a
 ### Conclusion
 
 Based on the required torque and operating speed, the 200 RPM DC geared motor was selected due to its ability to provide sufficient torque, stable performance, ease of control, and cost-effective operation.
+![200 RPM DC Geared Motor](images/200rpm_motor.jpg)
