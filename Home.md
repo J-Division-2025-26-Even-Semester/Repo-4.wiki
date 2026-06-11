@@ -38,5 +38,7 @@ FLOWCHART
 
 https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/Flowchart
 
+MOTOR-AND-ADAPTER-SELECTION
 
+https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/Motor-and-Adapter-selection
 
