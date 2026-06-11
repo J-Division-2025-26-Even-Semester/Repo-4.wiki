@@ -1,2 +1,3 @@
-Welcome to the Repo-4 wiki!
-<img width="887" height="147" alt="image" src="https://github.com/user-attachments/assets/730f2ae1-dcd5-401e-8dbc-2614fc4f2703" />
+TEAM INFORMATION
+
+https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/1.-Team-Information
