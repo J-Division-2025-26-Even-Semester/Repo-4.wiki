@@ -5,3 +5,7 @@ https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/1.-Team-Informat
 PERTINENT INFORMATION REGRADING CORN SHELLER
 
 https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/2.-Pertinent-Information-regarding-Corn-Sheller
+
+PROBLEM DEFINITION
+
+https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/3.-Problem-Definition 
