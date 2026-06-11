@@ -9,3 +9,8 @@ https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/2.-Pertinent-Inf
 PROBLEM DEFINITION
 
 https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/3.-Problem-Definition 
+
+3D SKETCH
+
+https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/3D-Sketch
+
