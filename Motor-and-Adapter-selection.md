@@ -155,4 +155,9 @@ The adapter provides efficient power conversion with minimal energy loss.
 
 The selected 12V DC adapter provides a stable and reliable power source for the 200 RPM DC geared motor. Its voltage compatibility, efficiency, and safe operation make it suitable for powering the Motorized Corn Shelling Machine.
 
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/550ccc03-ea77-4953-bc2c-946f6d237682" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/16f7099a-548a-4229-bb8a-854f15028935" />
+
+
+
 ---
