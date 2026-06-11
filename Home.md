@@ -22,4 +22,8 @@ VIRTUAL IMPLIMENTATION
 
 https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/6.-Virtual-Implementation
 
+SUSTAINABLE IMPLIMENTATION
+
+https://github.com/J-Division-2025-26-Even-Semester/Repo-4/wiki/8.-Sustainability-Calculations
+
 
